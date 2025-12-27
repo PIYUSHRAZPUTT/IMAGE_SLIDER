@@ -1,0 +1,63 @@
+<!-- Build an image slider (next/previous buttons). -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>image slider</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="wrap">
+        <div class="card">
+            <h1>Image Slider</h1>
+            <p>Use the buttons, dots, or keyboard arrows. Autoplay is
+                optional.</p>
+
+
+            <!-- Slider -->
+            <div class="slider" id="slider">
+                <div class="slides" id="slides">
+                    <div class="slide" data-index="0">
+                        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1600&auto=format&fit=crop&s=1"
+                            alt="Mountains at sunrise">
+                        <div class="caption">Mountains at sunrise</div>
+                    </div>
+
+
+                    <div class="slide" data-index="1">
+                        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600&auto=format&fit=crop&s=2"
+                            alt="Forest path in autumn">
+                        <div class="caption">Forest path in autumn</div>
+                    </div>
+
+
+                    <div class="slide" data-index="2">
+                        <img src="https://images.unsplash.com/photo-1470770903676-69b98201ea1c?q=80&w=1600&auto=format&fit=crop&s=3"
+                            alt="Calm sea and beach">
+                        <div class="caption">Calm sea and beach</div>
+                    </div>
+
+
+                    <div class="slide" data-index="3">
+                        <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?q=80&w=1600&auto=format&fit=crop&s=4"
+                            alt="City skyline at dusk">
+                        <div class="caption">City skyline at dusk</div>
+                    </div>
+                </div>
+
+
+                <button class="btns prev" id="prevBtn" aria-label="Previous slide">❮</button>
+                <button class="btns next" id="nextBtn" aria-label="Next slide">❯</button>
+
+
+                <div class="dots" id="dots" role="tablist" aria-label="Select slide"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

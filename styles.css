@@ -1,0 +1,155 @@
+* {
+    box-sizing: border-box
+}
+
+:root {
+    --accent: #1976d2;
+    --bg: #fafafa;
+    --card: #fff;
+    --shadow: 0 10px 30px rgba(9, 10, 15, 0.08);
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    background: var(--bg);
+    color: #111
+}
+
+.wrap {
+    max-width: 920px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.card {
+    background: var(--card);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    padding: 18px
+}
+
+h1 {
+    margin: 0 0 14px;
+    font-size: 20px
+}
+
+p {
+    margin: 0 0 12px;
+    color: #444;
+    font-size: 14px;
+}
+
+
+
+/* Slider core */
+.slider {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.slides {
+    display: flex;
+    transition: transform 420ms cubic-bezier(.22, .9, .33, 1);
+    will-change: transform;
+}
+
+.slide {
+    min-width: 100%;
+    user-select: none;
+    pointer-events: none;
+    position: relative;
+}
+
+.slide img {
+    display: block;
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+}
+
+/* buttons */
+.btns {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    bottom: 12px;
+    cursor: pointer;
+}
+
+.btns:active {
+    transform: translateY(-50%) scale(.98);
+}
+
+.prev {
+    left: 12px;
+}
+
+.next {
+    right: 12px;
+}
+
+/* indicators */
+.dots {
+    display: flex;
+    gap: 8px;
+    position: absolute;
+    left: 50%;
+    transform: translateY(-50%);
+    bottom: 12px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 99px;
+    background: rgba(red, green, blue, 0.8);
+    border: 2px solid rgba(0, 0, 0, 0.06);
+    cursor: pointer;
+}
+
+.dot.active {
+    background: var(--accent);
+    border-color: transparent;
+}
+
+/* caption */
+.caption {
+    position: absolute;
+    left: 16px;
+    bottom: 54px;
+    color: #fff;
+    text-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+    font-weight: 600;
+    padding: 6px 10px;
+    border-radius: 6px;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0.28));
+}
+
+
+/* responsive */
+@media (max-width:640px) {
+    .slide img {
+        height: 260px
+    }
+
+    .btns {
+        padding: 8px
+    }
+}
+
+
+/* visually-hidden helper for accessibility */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0
+}
